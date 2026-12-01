@@ -3818,7 +3818,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C7419429"
+		(property "LCSC" "C49678"
 			(at 120.65 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -3933,7 +3933,7 @@
 				)
 			)
 		)
-		(property "LCSC" "-"
+		(property "LCSC" "C1743"
 			(at 66.04 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -5586,7 +5586,7 @@
 				)
 			)
 		)
-		(property "LCSC" "-"
+		(property "LCSC" "C27834"
 			(at 97.79 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -6091,7 +6091,7 @@
 				)
 			)
 		)
-		(property "LCSC" "-"
+		(property "LCSC" "C1743"
 			(at 76.2 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -6704,7 +6704,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C7468408"
+		(property "LCSC" "C17673"
 			(at 238.76 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -6819,7 +6819,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C7468408"
+		(property "LCSC" "C17673"
 			(at 181.61 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -7046,7 +7046,7 @@
 				)
 			)
 		)
-		(property "LCSC" "-"
+		(property "LCSC" "C27834"
 			(at 87.63 60.96 0)
 			(hide yes)
 			(show_name no)

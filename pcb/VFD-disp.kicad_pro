@@ -636,7 +636,7 @@
     },
     "bom_presets": [],
     "bom_settings": {
-      "exclude_dnp": false,
+      "exclude_dnp": true,
       "fields_ordered": [
         {
           "group_by": false,
@@ -727,11 +727,17 @@
           "label": "Comment",
           "name": "Comment",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC-extra",
+          "name": "LCSC-extra",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
-      "include_excluded_from_bom": false,
+      "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
@@ -785,7 +791,7 @@
         "uuid": "cae6bc37-1dab-478a-ae03-a930606a6e90"
       }
     ],
-    "used_designators": "SW1,IVLM3\\-5/1,RV1,RV4,L2-3,HV5812WG1-2,#PWR1-18,#PWR24-36,#PWR41-43,#PWR46,#PWR48-53,#PWR57-58,#PWR64-70,#PWR75,#PWR77-84,#PWR86-95,#PWR97-99,#PWR104-115,#PWR117-118,#PWR121-124,D2-5,D7-10,C1-4,C9-13,C15-24,C26-28,C30,C33-34,C37-44,R1-2,R7,R9-20,R23-27,R33-37,R40-41,F4-5,Q2,U1,U3-5,U7-11,U14-15",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
